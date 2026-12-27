@@ -161,7 +161,12 @@ body {
 
 .ib-headline span {
   color: #fb0000;
-  -webkit-text-stroke: px #0a0a0a;
+  -wbkit-text-stroke: px #0a0a0a;
+text-shadow:
+   -1px -1px 0 black,
+    1px -1px 0 black,
+   -1px  1px 0 black,
+     1px  1px 0 black;
 }
 
 .ib-sub {
