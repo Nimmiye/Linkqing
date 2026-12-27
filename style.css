@@ -1013,7 +1013,7 @@ width: 88%;
 }
 
 /* Darken the bottom so floor text reads clean */
-.belief-overlay {
+.blief-overlay {
   position: absolute;
   inset: 0;
   background:
